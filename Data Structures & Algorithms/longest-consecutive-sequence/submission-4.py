@@ -1,0 +1,14 @@
+class Solution:
+    def longestConsecutive(self, nums: List[int]) -> int:
+        consec = {n : None for n in nums}
+        for k, v in consec.items():
+            nxt = k+1
+            i = 1
+            while nxt in consec:
+                nxt = nxt+1
+                i+=1
+            else:
+                consec[k] = + i
+            
+        return max(consec.values())
+            
